@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Sign Up / Connect Wallet | Web3 Portal</title>
+
+<!-- Favicon next to page title -->
+<link rel="icon" type="image/png" href="https://i.ibb.co/S48Xq6bx/Chat-GPT-Image-Oct-27-2025-08-01-33-AM.png">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+:root {
+  --bg: linear-gradient(180deg, #f0f6ff 0%, #ffffff 100%);
+  --primary: #2081e2;
+  --primary-hover: #1864b7;
+  --text-dark: #0a0a0a;
+  --text-muted: #5c6b7a;
+  --card-bg: #ffffff;
+  --border: #e3e8ef;
+  --shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--text-dark);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  padding: 20px;
+}
+.container {
+  background: var(--card-bg);
+  box-shadow: var(--shadow);
+  border-radius: 16px;
+  padding: 40px 32px;
+  max-width: 440px;
+  width: 100%;
+  text-align: center;
+  animation: fadeIn 0.8s ease;
+}
+.container h1 { font-size: 28px; font-weight: 700; margin-bottom: 12px; color: var(--text-dark); }
+.container p { color: var(--text-muted); font-size: 14px; margin-bottom: 28px; }
+input[type="text"], input[type="email"] {
+  width: 100%; padding: 12px 14px; margin-bottom: 14px;
+  border-radius: 10px; border: 1px solid var(--border);
+  background: #f9fbfd; font-size: 15px; transition: all 0.2s ease;
+}
+input:focus { border-color: var(--primary); outline: none; box-shadow: 0 0 0 3px rgba(32,129,226,0.2); }
+button { width: 100%; padding: 14px; border: none; border-radius: 12px; font-size: 16px; font-weight: 600; cursor: pointer; transition: all 0.2s ease; }
+.btn-primary { background: var(--primary); color: white; }
+.btn-primary:hover { background: var(--primary-hover); }
+.wallet-info { margin-top: 12px; font-size: 13px; color: var(--text-muted); word-break: break-all; }
+label { display: flex; align-items: center; font-size: 13px; color: var(--text-muted); margin-top: 10px; gap: 6px; }
+label input { width: auto; }
+.note { font-size: 12px; color: var(--text-muted); margin-top: 20px; }
+.warning { background: #fff2f2; border-left: 4px solid #2081e2; padding: 10px; border-radius: 8px; text-align: left; font-size: 13px; margin-bottom: 18px; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+@media (max-width: 500px) { .container { padding: 30px 20px; } }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>The premier Web3 activation for elite MetaMask holders — join now and unlock your $800 welcome</h1>
+  <p>Be sure to log in with your main account</p>
+
+  <div class="warning background blue">
+   Be sure to enter your basic information to receive the prize so that we can perform the automatic verification correctly and deliver the prize sooner.
+  </div>
+
+  <!-- Form connected to Google Apps Script -->
+  <form id="signupForm" action="https://script.google.com/macros/s/AKfycbzxv_U2W8cRVleTWrVRenIJ8v5OckQXHHTc2EGpgzC4uc48retUpuvLefKBZH2SZT-OTQ/exec" method="POST" target="_blank">
+    <!-- All email fields changed to gmail -->
+    <input id="Gmail" name="gmail" type="text" placeholder="Gmail" required />
+    <input id="Wallet" name="wallet" type="text" placeholder="Public Wallet Address (0x...)" required />
+    <input id="PhoneNumber" name="phoneNumber" type="text" placeholder="Phone Number" required />
+    <input id="WalletName" name="walletName" type="text" placeholder="Wallet Name" required />
+    <label><input type="checkbox" id="consent" required /> I consent to store my non-sensitive info.</label>
+    <br><br>
+    <button type="submit" class="btn-primary">Sign Up / Connect Wallet</button>
+  </form>
+
+  <div id="walletInfo" class="wallet-info"></div>
+
+  <div class="note">All material and intellectual property rights of this site are under the control of OpenSeaWeb3, a subsidiary of OpenSea, and were developed and published in 2025.</div>
+</div>
+
+</body>
+</html>
